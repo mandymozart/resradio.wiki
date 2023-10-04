@@ -1,3 +1,4 @@
+# Servers
 | Name | Production | Stage | Info |
 |------|------------|-------|------|
 | www | https://www.res.radio | https://res-stage.netlify.app | website with primary user interface |
@@ -6,7 +7,7 @@
 | Sanity | https://resradio.sanity.io | * | Backend stats and logs |
 | Prismic GraphQL | https://resradio.prismic.io/graphql | * | GraphQL interface |
 
-### SaaS
+# SaaS
 | Provider | Domain | Info |
 | ---------|--------|------|
 | Netlify | https://www.netlify.com | Client Host / CI/CD
