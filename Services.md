@@ -1,4 +1,4 @@
-# Servers
+# Services
 | Name | Production | Stage | Info |
 |------|------------|-------|------|
 | www | https://www.res.radio | https://res-stage.netlify.app | website with primary user interface |
